@@ -1,0 +1,8 @@
+Trong Spring Boot, các dependency thường không cần ghi rõ version vì đã có
+"Dependency Management" (quản lý phụ thuộc) sẵn.
+
+Cụ thể:
+- Spring Boot sử dụng spring-boot-dependencies (BOM - Bill of Materials)
+- BOM này định nghĩa sẵn version tương thích cho tất cả thư viện
+
+→ Khi thêm dependency, Gradle/Maven sẽ tự lấy version phù hợp
